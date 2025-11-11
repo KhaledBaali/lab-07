@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unsplash Image Search - Lab 7</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>(Lab 7)</h1>
+    <p>Search images using Unsplash API — XHR, Fetch (Promises), and Fetch (Async/Await).</p>
+  </header>
+
+  <main>
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search for images..." />
+      <div class="buttons">
+        <button id="searchBtn">Search (Async/Await)</button>
+        <button id="searchFetchBtn">Search (Fetch + Promises)</button>
+        <button id="searchXhrBtn">Search (XHR)</button>
+      </div>
+    </div>
+
+    <div id="results" class="image-grid" aria-live="polite"></div>
+  </main>
+
+  <footer>
+    <p>Lab 7 — Asynchronous JavaScript (XMLHttpRequest, Fetch, Async/Await)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
